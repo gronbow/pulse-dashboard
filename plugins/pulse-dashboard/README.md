@@ -24,3 +24,7 @@ See the repository root README and
 [`docs/COMPACT_WIDGET_MODE.md`](../../docs/COMPACT_WIDGET_MODE.md) for
 installation, architecture, privacy boundaries, data definitions, and current
 Beta limitations.
+
+## License
+
+This plugin is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
