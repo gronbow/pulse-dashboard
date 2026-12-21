@@ -1,6 +1,7 @@
 {
   "name": "pulse-dashboard",
   "version": "0.5.6",
+  "license": "SEE LICENSE IN LICENSE",
   "productName": "Pulse Dashboard",
   "description": "A privacy-first, Codex-hosted health and training desktop dashboard with compact widget layouts.",
   "author": "Qin Lipeng",

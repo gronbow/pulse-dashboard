@@ -1,5 +1,7 @@
 # Pulse Dashboard
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Pulse 是一个由 Codex 宿主驱动的 Windows 健康与训练桌面看板。Codex 通过用户已经连接并授权的 COROS MCP 读取数据、生成训练洞察，再将经过归一化和脱敏的快照交给 Pulse 在桌面卡片中展示。
 
 > **公开版本：v0.5.5 Beta；当前源码：v0.5.6 候选（尚未发布）**。这是可运行的公开测试项目，不是官方 COROS 客户端，不是独立数据监测 App，也不是医疗产品。真实数据更新仍需从 Codex 任务发起；桌面上的“读取同步”只重读本机已有快照。Desktop 与 Codex 插件必须使用同一发布版本，详见[版本兼容性](docs/VERSION_COMPATIBILITY.md)。
@@ -176,4 +178,4 @@ npm run dist:win
 
 ## License
 
-[MIT](LICENSE)。第三方数据源名称和商标归其所有者所有；Pulse 与 COROS 或其他可穿戴平台不存在官方隶属或背书关系。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，第三方材料仍适用其各自的许可。 第三方数据源名称和商标归其所有者所有；Pulse 与 COROS 或其他可穿戴平台不存在官方隶属或背书关系。
